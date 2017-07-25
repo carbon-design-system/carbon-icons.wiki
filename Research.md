@@ -1,3 +1,4 @@
 - [Stuff at the Top of an SVG](https://medium.com/@pnowelldesign/stuff-at-the-top-of-an-svg-f3ad198eb54e) medium.com
 - [Inline SVG vs Icon Fonts](https://css-tricks.com/icon-fonts-vs-svg/) css-tricks.com
 - [How can I make my icon system accessible](https://css-tricks.com/can-make-icon-system-accessible/) css-tricks.com
+- [Alt Text Convention for Inline SVG (StackOverflow)](https://stackoverflow.com/questions/4697100/accessibility-recommended-alt-text-convention-for-svg-and-mathml)
